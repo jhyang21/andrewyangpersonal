@@ -32,18 +32,18 @@ export default function CupNotesHome() {
         <h1 className="text-3xl font-semibold sm:text-4xl">The cup note</h1>
         <div className="cn-prose text-lg">
           <p>
-            Starbucks told baristas to write a note on every cup. Saturday, 8:40, line out the door:
-            a smiley. Two pm, dead quiet: a whole sentence. Same rule, different cup.
+            Last year, Starbucks told baristas to start writing a "meaningful note" on every cup, regardless of how busy it was.
+            This meant depending on the shift, the note could be a smiley (technically no since they outright banned smileys), 
+            a whole sentence, or even a full paragraph.
           </p>
           <p>
-            The rule was never the decision. The rollout was. Mandate it or ask nicely? Full note, or
-            does a smiley count in a rush? Baristas said peak is when it hurts. The union took it to
-            the labor board.
+            The main decision explored here is whether to mandate the note or have it be optional; and whether
+            to require a full note, or allow for a smiley or short note.
           </p>
           <p>
-            So I ran it. Six stores, twelve baristas, 96 customers, every one played by a model,
+            So I ran this simulation with 6 stores, 12 baristas, 96 customers,
             under {rules} versions of the rule and {shifts} kinds of shift. {index.scenarios.length}{" "}
-            runs. Pick a run.
+            runs.
           </p>
         </div>
       </header>
@@ -161,7 +161,7 @@ export default function CupNotesHome() {
       </section>
 
       <p className="max-w-3xl">
-        How the people, prompts and numbers were made: <Link href={`${BASE}/method`}>Method</Link>.
+        How this project was setup: <Link href={`${BASE}/method`}>Method</Link>.
       </p>
     </div>
   );
